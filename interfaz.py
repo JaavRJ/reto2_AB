@@ -19,6 +19,7 @@ class Interfaz:
     """Ventana con los controles y las tres graficas."""
 
     def __init__(self):
+        """Crea la figura, los ejes de las graficas y los controles."""
         self.fig = plt.figure(figsize=(13, 7))
         self.fig.canvas.manager.set_window_title("GWO + jerarquías estocásticas")
         self.ax_conv = self.fig.add_axes([0.28, 0.56, 0.69, 0.37])

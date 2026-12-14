@@ -148,6 +148,7 @@ def espacio_factible(muestras=1_000_000, semilla=123):
 
 
 def main():
+    """Corre todos los experimentos y guarda tablas, resumen y graficas."""
     os.makedirs(SALIDA, exist_ok=True)
     datos, info = {}, {"casos": {}, "sensibilidad": []}
     with Pool() as pool:
